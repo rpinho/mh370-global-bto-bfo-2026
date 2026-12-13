@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "MH370 Global 7-Arc BTO+BFO Trajectory Inversion (Pre-Registered Blinded Protocol & Tempered SMC Posterior)"
+message: "If you use this software, data, or analysis, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/mh370-global-bto-bfo-2026"
+license: MIT
+date-released: "2026-12-13"
+keywords:
+  - MH370
+  - Inmarsat
+  - BTO
+  - BFO
+  - Sequential Monte Carlo
+  - trajectory inversion
+  - open science
+abstract: >-
+  Pre-registered, blinded global 7-arc Inmarsat BTO+BFO trajectory inversion for
+  MH370 using raw public Ashton et al. (2015) tables, Holland (2017) BFO noise
+  statistics, NCEP 250 hPa reanalysis winds, and IGRF-2014 magnetic declination.
+  Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM
+  refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh
+  clone. Not externally peer-reviewed.
