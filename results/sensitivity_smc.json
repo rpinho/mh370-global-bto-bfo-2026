@@ -1,0 +1,151 @@
+{
+  "mode": "const_true_track",
+  "solver": "tempered_smc",
+  "n_particles": 600,
+  "n_mh_steps": 4,
+  "seed": 42,
+  "runtime_sec": 51.89,
+  "sweeps_1d": {
+    "nominal": {
+      "lat_p05": -38.4656,
+      "lat_p50": -37.8174,
+      "lat_p95": -37.348,
+      "chi2_min": 16.486,
+      "log_evidence": -67.042
+    },
+    "bto_-60us": {
+      "lat_p05": -38.673,
+      "lat_p50": -37.8975,
+      "lat_p95": -37.2319,
+      "chi2_min": 14.081,
+      "log_evidence": -64.893
+    },
+    "bto_-30us": {
+      "lat_p05": -38.5779,
+      "lat_p50": -37.8092,
+      "lat_p95": -37.2637,
+      "chi2_min": 14.853,
+      "log_evidence": -65.309
+    },
+    "bto_+30us": {
+      "lat_p05": -38.3643,
+      "lat_p50": -37.7241,
+      "lat_p95": -37.396,
+      "chi2_min": 19.556,
+      "log_evidence": -68.587
+    },
+    "bto_+60us": {
+      "lat_p05": -38.3883,
+      "lat_p50": -37.7822,
+      "lat_p95": -37.4476,
+      "chi2_min": 23.136,
+      "log_evidence": -70.826
+    },
+    "bfo_-10Hz": {
+      "lat_p05": -38.945,
+      "lat_p50": -38.1279,
+      "lat_p95": -37.4271,
+      "chi2_min": 49.185,
+      "log_evidence": -82.482
+    },
+    "bfo_-5Hz": {
+      "lat_p05": -38.6509,
+      "lat_p50": -37.9296,
+      "lat_p95": -37.3436,
+      "chi2_min": 23.859,
+      "log_evidence": -70.035
+    },
+    "bfo_+5Hz": {
+      "lat_p05": -38.3567,
+      "lat_p50": -37.752,
+      "lat_p95": -37.3027,
+      "chi2_min": 27.91,
+      "log_evidence": -72.675
+    },
+    "bfo_+10Hz": {
+      "lat_p05": -38.2234,
+      "lat_p50": -37.6078,
+      "lat_p95": -37.3009,
+      "chi2_min": 57.741,
+      "log_evidence": -88.35
+    },
+    "ocxo_-2Hz/hr": {
+      "lat_p05": -38.9982,
+      "lat_p50": -38.1598,
+      "lat_p95": -37.5033,
+      "chi2_min": 22.707,
+      "log_evidence": -69.415
+    },
+    "ocxo_-1Hz/hr": {
+      "lat_p05": -38.7152,
+      "lat_p50": -37.9591,
+      "lat_p95": -37.3764,
+      "chi2_min": 14.751,
+      "log_evidence": -65.564
+    },
+    "ocxo_+1Hz/hr": {
+      "lat_p05": -38.293,
+      "lat_p50": -37.6664,
+      "lat_p95": -37.2647,
+      "chi2_min": 27.424,
+      "log_evidence": -72.844
+    },
+    "ocxo_+2Hz/hr": {
+      "lat_p05": -38.0895,
+      "lat_p50": -37.5685,
+      "lat_p95": -37.2433,
+      "chi2_min": 47.937,
+      "log_evidence": -83.226
+    },
+    "zero_wind": {
+      "lat_p05": -37.7383,
+      "lat_p50": -37.2602,
+      "lat_p95": -37.034,
+      "chi2_min": 22.956,
+      "log_evidence": -71.263
+    },
+    "ncep_1.2x": {
+      "lat_p05": -38.7172,
+      "lat_p50": -37.9682,
+      "lat_p95": -37.4051,
+      "chi2_min": 16.299,
+      "log_evidence": -66.339
+    },
+    "u_bias_-10kt": {
+      "lat_p05": -38.516,
+      "lat_p50": -37.7328,
+      "lat_p95": -37.2643,
+      "chi2_min": 16.661,
+      "log_evidence": -66.785
+    },
+    "u_bias_+10kt": {
+      "lat_p05": -38.548,
+      "lat_p50": -37.8448,
+      "lat_p95": -37.3491,
+      "chi2_min": 16.42,
+      "log_evidence": -67.031
+    },
+    "v_bias_-10kt": {
+      "lat_p05": -38.4528,
+      "lat_p50": -37.7187,
+      "lat_p95": -37.3982,
+      "chi2_min": 16.851,
+      "log_evidence": -66.622
+    },
+    "v_bias_+10kt": {
+      "lat_p05": -38.3339,
+      "lat_p50": -37.5553,
+      "lat_p95": -37.2018,
+      "chi2_min": 16.464,
+      "log_evidence": -67.067
+    }
+  },
+  "joint_nuisance_marginalized_smc": {
+    "n_nuisance_draws": 24,
+    "nuisance_ess": 4.96,
+    "lat_p05": -38.6111,
+    "lat_p50": -37.856,
+    "lat_p95": -37.2748,
+    "ci90_width_deg": 1.3363
+  }
+}

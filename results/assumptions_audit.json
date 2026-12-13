@@ -1,0 +1,81 @@
+{
+  "solver": "tempered_smc",
+  "n_particles": 600,
+  "n_mh_steps": 4,
+  "A1_constant_mach_counterexample": {
+    "true_mach_step": -0.04,
+    "true_arc7_lat": -35.934,
+    "inferred_lat_p50": -34.994,
+    "inferred_ci90": [
+      -35.845,
+      -34.562
+    ],
+    "lat_error_deg": 0.939,
+    "ci90_covers_truth": false,
+    "chi2_min": 4.916,
+    "chi2_red": 0.492
+  },
+  "A2_unobserved_late_turn_counterexample": {
+    "late_turn_deg": 25.0,
+    "t_late_turn_utc": "22:41:22",
+    "true_arc7_lat": -35.442,
+    "inferred_lat_p50": -33.479,
+    "inferred_ci90": [
+      -33.542,
+      -33.018
+    ],
+    "lat_error_deg": 1.963,
+    "ci90_covers_truth": false,
+    "chi2_min": 1395.156,
+    "chi2_red": 139.516
+  },
+  "A3_wind_field_error_counterexample": {
+    "u_bias_kt": 10.0,
+    "v_bias_kt": 10.0,
+    "true_arc7_lat": -36.019,
+    "inferred_lat_p50": -36.143,
+    "inferred_ci90": [
+      -37.221,
+      -35.14
+    ],
+    "lat_error_deg": -0.124,
+    "ci90_covers_truth": true,
+    "chi2_min": 0.048
+  },
+  "A4_correlated_bto_ocxo_counterexample": {
+    "bto_bias_offset_us": 45.0,
+    "ocxo_drift_hz_hr": 2.0,
+    "true_arc7_lat": -36.911,
+    "inferred_lat_p50": -38.069,
+    "inferred_ci90": [
+      -38.927,
+      -36.958
+    ],
+    "lat_error_deg": -1.159,
+    "ci90_covers_truth": false,
+    "chi2_min": 17.636
+  },
+  "A5_vertical_velocity_bfo_proof": {
+    "hz_per_100fpm_at_arc7": -1.772,
+    "hz_for_4000fpm_descent": -70.9
+  },
+  "A6_inclined_satellite_ephemeris_proof": {
+    "sat_displacement_from_nominal_km_at_0019": 394.0,
+    "bto_error_if_static_sat_us": -614.5
+  },
+  "A7_radar_anchor_sensitivity": {
+    "anchor_shift_deg": [
+      0.25,
+      -0.25
+    ],
+    "true_arc7_lat": -36.673,
+    "inferred_lat_p50": -36.785,
+    "inferred_ci90": [
+      -37.787,
+      -36.14
+    ],
+    "lat_error_deg": -0.112,
+    "ci90_covers_truth": true,
+    "chi2_min": 4.17
+  }
+}
