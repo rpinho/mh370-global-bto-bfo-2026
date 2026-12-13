@@ -9,7 +9,7 @@
 ## Release Metadata
 
 - **Repository:** `https://github.com/rpinho/mh370-global-bto-bfo-2026`
-- **Zenodo DOI:** *(pending minting)*
+- **Zenodo DOI:** `https://doi.org/10.5281/zenodo.25162422` (Concept DOI: `10.5281/zenodo.25162421`, Record: `https://zenodo.org/record/25162422`)
 - **Verification status:** Internally audited via independent blind `CLEAN_ROOM` refereeing (`REFEREE_R1.md` → `MINOR REVISION`, `REFEREE_R2.md` → **`VERDICT: ACCEPT`**). **Not externally peer-reviewed.**
 - **AI-assistance disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
 

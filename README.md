@@ -1,5 +1,7 @@
 # MH370 Global 7-Arc BTO+BFO Trajectory Inversion
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25162422.svg)](https://doi.org/10.5281/zenodo.25162422)
+
 A pre-registered, blinded global trajectory inversion of the seven Inmarsat Burst Timing Offset (BTO) arcs and level-flight cruise Burst Frequency Offset (BFO) measurements for Malaysia Airlines Flight MH370, built strictly from raw public physical data and validated against 4,250 pre-unblinding synthetic and scrambled-null controls.
 
 > **Disclosure:** Directed by Ricardo Pinho; analysis and independent blind `CLEAN_ROOM` refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. **Not externally peer-reviewed.**
@@ -97,4 +99,4 @@ python -m mh370_swarm.unblind
 
 - **Code:** MIT License ([`LICENSE`](LICENSE)).
 - **Documentation & Results:** Creative Commons Attribution 4.0 International (CC-BY-4.0).
-- **Citation:** See [`CITATION.cff`](CITATION.cff).
+- **Citation:** Pinho, R. (2026). *MH370 Global 7-Arc BTO+BFO Trajectory Inversion (Pre-Registered Blinded Protocol & Tempered SMC Posterior)* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25162422 (see also [`CITATION.cff`](CITATION.cff)).
